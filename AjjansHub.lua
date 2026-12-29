@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://raw.githubusercontent.com/kazzzmo/meme/refs/heads/main/AJJANS_VietHoa_Crimson.lua"))()
+loadstring(game:HttpGet("https://robloxscriptbest.com/script/loader.php?script=nolag"))()
