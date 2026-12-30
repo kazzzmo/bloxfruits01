@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://raw.githubusercontent.com/kazzzmo/bloxfruits01/refs/heads/main/429390382936185.lua"))()
+loadstring(game:HttpGet("https://robloxscriptbest.com/script/loader.php?script=kitsunehub"))()
