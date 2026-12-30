@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://robloxscriptbest.com/script/loader.php?script=mainbloxfruits"))()
+loadstring(game:HttpGet("https://gbzyuu.pages.dev/loader"))()
